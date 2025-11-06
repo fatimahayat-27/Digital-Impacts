@@ -1,0 +1,125 @@
+.blackhed {
+    color: black;
+
+}
+
+.bluehed {
+    color: rgb(0, 152, 223);
+}
+
+.servicehed {
+    margin-left: 250px;
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 190px;
+}
+
+.top {
+    display: flex;
+    gap: 90px;
+  
+}
+
+.box1 {
+    color: black;
+    text-align: center;
+    border: 3px solid rgb(0, 152, 223);
+    border-radius: 10px;
+    padding: 20px;
+    width: 25%;
+    height: 250px;
+    border-top: 15px solid rgb(0, 152, 223);
+    border-bottom: 15px solid rgb(0, 152, 223);
+    box-shadow: 10px 10px 5px;
+    margin-left: 250px;
+
+}
+.box2{
+     color: black;
+    text-align: center;
+    border: 3px solid rgb(0, 152, 223);
+    border-radius: 10px;
+    padding: 20px;
+    width: 25%;
+    height: 250px;
+    border-top: 15px solid rgb(0, 152, 223);
+    border-bottom: 15px solid rgb(0, 152, 223);
+    box-shadow: 10px 10px 5px;
+    
+}
+.box3{
+ color: black;
+    text-align: center;
+    border: 3px solid rgb(0, 152, 223);
+    border-radius: 10px;
+    padding: 20px;
+    width: 25%;
+    height: 250px;
+    border-top: 15px solid rgb(0, 152, 223);
+    border-bottom: 15px solid rgb(0, 152, 223);
+    box-shadow: 10px 10px 5px;
+}
+.bottom{
+    display: flex;
+    gap: 90px;
+}
+.box4{
+     color: black;
+    text-align: center;
+    border: 3px solid rgb(0, 152, 223);
+    border-radius: 10px;
+    padding: 20px;
+    width: 20%;
+    height: 250px;
+    margin-top: 80px;
+    border-top: 15px solid rgb(0, 152, 223);
+    border-bottom: 15px solid rgb(0, 152, 223);
+    box-shadow: 10px 10px 5px;
+    margin-left: 400px;
+}
+.box5{
+      color: black;
+    text-align: center;
+    border: 3px solid rgb(0, 152, 223);
+    border-radius: 10px;
+    padding: 20px;
+    width: 20%;
+    height: 250px;
+    margin-top: 80px;
+    border-top: 15px solid rgb(0, 152, 223);
+    border-bottom: 15px solid rgb(0, 152, 223);
+    box-shadow: 10px 10px 5px;
+    
+}
+.industry{
+    display: flex;
+    text-align: center;
+    margin-left: 600px;
+    margin-top: 80px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.workpara{
+    color: black;
+    margin-left: 100px;
+    text-align: center;
+}
+.servimgbar{
+    background-color: rgb(247, 247, 247);
+}
+.row1{
+    display: flex;
+    gap: 320px;
+    padding-left: 70px;
+}
+.servimg{
+    height: 250px;
+}
+.row2{
+    display: flex;
+    gap: 320px;
+    padding-left: 70px;
+}
+.imghed{
+color: black;
+margin-left: 60px;
+}
